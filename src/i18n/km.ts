@@ -103,6 +103,7 @@ export const km: Record<TranslationKey, string> = {
   'footer.examPapers': 'មន្ទីរពិសោធន៍ប្រឡង',
   'footer.copyright': '© {year} High School Math។ សម្រាប់ចិត្តចង់ដឹង។',
   'footer.meta': 'ថ្នាក់ទី៧–១២ · ខ្មែរ និង English · ដំណើរការបានក្រោយពេលផ្ទុកដំបូង',
+  'footer.builtBy': 'បង្កើតដោយ',
 
   /* Home ------------------------------------------------------------- */
   'home.kickerBadge': 'Math High School',

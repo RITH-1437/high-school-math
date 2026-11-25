@@ -494,6 +494,16 @@
   margin: 0;
 }
 
+.footer-credit {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.footer-credit:hover {
+  color: var(--hero-accent);
+}
+
 .footer-symbol {
   color: var(--hero-accent);
   font-family: var(--font-display);

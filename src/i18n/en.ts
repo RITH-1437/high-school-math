@@ -100,6 +100,7 @@ export const en = {
   'footer.examPapers': 'Exam practice papers',
   'footer.copyright': '© {year} High School Math. Made for curious minds.',
   'footer.meta': 'Grades 7–12 · Khmer and English · Works offline after first load',
+  'footer.builtBy': 'Built by',
 
   /* Home ------------------------------------------------------------- */
   'home.kickerBadge': 'Math High School',

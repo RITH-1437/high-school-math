@@ -90,6 +90,12 @@ export function Footer() {
             <span className="footer-symbol">∀</span>
           </p>
           <p>{t('footer.meta')}</p>
+          <p>
+            {t('footer.builtBy')}{' '}
+            <a className="footer-credit" href="https://rith-1437.github.io/protfolio_professional_done/" target="_blank" rel="author noopener">
+              RIN Nairith
+            </a>
+          </p>
         </div>
       </div>
     </footer>
