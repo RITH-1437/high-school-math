@@ -374,16 +374,16 @@ export function ProbabilityLab() {
                   {pick('Edit node', 'កែប្រែថ្នាំង')}
                 </p>
                 <div className="prob-lab__field-row">
-                  <label className="prob-lab__field-label">{pick('Label', 'ស្លាក')}</label>
-                  <input type="text" value={editLabel} maxLength={8}
+                  <label htmlFor="prob-node-label" className="prob-lab__field-label">{pick('Label', 'ស្លាក')}</label>
+                  <input id="prob-node-label" type="text" value={editLabel} maxLength={8}
                     className="prob-lab__text-input"
                     onChange={e => setEditLabel(e.target.value)}
                     onBlur={commitEdit}
                     onKeyDown={e => e.key === 'Enter' && commitEdit()} />
                 </div>
                 <div className="prob-lab__field-row">
-                  <label className="prob-lab__field-label">{pick('Probability', 'លទ្ធភាព')}</label>
-                  <input type="text" value={editProb} placeholder="e.g. 1/3"
+                  <label htmlFor="prob-node-prob" className="prob-lab__field-label">{pick('Probability', 'លទ្ធភាព')}</label>
+                  <input id="prob-node-prob" type="text" value={editProb} placeholder="e.g. 1/3"
                     className="prob-lab__text-input"
                     onChange={e => setEditProb(e.target.value)}
                     onBlur={commitEdit}
@@ -482,14 +482,14 @@ export function ProbabilityLab() {
           </div>
           <div className="prob-lab__count-inputs">
             <div className="prob-lab__count-field">
-              <label>n</label>
-              <input type="number" min={0} max={20} value={permN}
+              <label htmlFor="prob-perm-n">n</label>
+              <input id="prob-perm-n" type="number" min={0} max={20} value={permN}
                 className="prob-lab__num-input"
                 onChange={e => setPermN(Math.min(20, Math.max(0, Number(e.target.value))))} />
             </div>
             <div className="prob-lab__count-field">
-              <label>k</label>
-              <input type="number" min={0} max={permN} value={permK}
+              <label htmlFor="prob-perm-k">k</label>
+              <input id="prob-perm-k" type="number" min={0} max={permN} value={permK}
                 className="prob-lab__num-input"
                 onChange={e => setPermK(Math.min(permN, Math.max(0, Number(e.target.value))))} />
             </div>
@@ -508,14 +508,14 @@ export function ProbabilityLab() {
           </div>
           <div className="prob-lab__count-inputs">
             <div className="prob-lab__count-field">
-              <label>n</label>
-              <input type="number" min={0} max={20} value={combN}
+              <label htmlFor="prob-comb-n">n</label>
+              <input id="prob-comb-n" type="number" min={0} max={20} value={combN}
                 className="prob-lab__num-input"
                 onChange={e => setCombN(Math.min(20, Math.max(0, Number(e.target.value))))} />
             </div>
             <div className="prob-lab__count-field">
-              <label>k</label>
-              <input type="number" min={0} max={combN} value={combK}
+              <label htmlFor="prob-comb-k">k</label>
+              <input id="prob-comb-k" type="number" min={0} max={combN} value={combK}
                 className="prob-lab__num-input"
                 onChange={e => setCombK(Math.min(combN, Math.max(0, Number(e.target.value))))} />
             </div>

@@ -242,10 +242,10 @@ export function BacIISprintDrill() {
 
           {/* Time mode selector */}
           <div style={{ marginBottom: '1.5rem' }}>
-            <label style={{ display: 'block', fontWeight: 600, fontSize: '0.95rem', marginBottom: '0.5rem', color: 'var(--ink)' }}>
+            <p id="sprint-timer-heading" style={{ display: 'block', fontWeight: 600, fontSize: '0.95rem', margin: '0 0 0.5rem', color: 'var(--ink)' }}>
               {pick('Select Timer Mode', 'ជ្រើសរើសរយៈពេល')}
-            </label>
-            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '0.75rem' }}>
+            </p>
+            <div role="group" aria-labelledby="sprint-timer-heading" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(120px, 1fr))', gap: '0.75rem' }}>
               {[
                 { time: 180, labelEn: '3 Mins (Speed)', labelKm: '៣ នាទី (ល្បឿន)' },
                 { time: 300, labelEn: '5 Mins (Standard)', labelKm: '៥ នាទី (ស្តង់ដារ)' },
@@ -254,6 +254,7 @@ export function BacIISprintDrill() {
                 <button
                   key={m.time}
                   type="button"
+                  aria-pressed={timerMode === m.time}
                   onClick={() => setTimerMode(m.time)}
                   style={{
                     minHeight: '48px',
@@ -276,16 +277,17 @@ export function BacIISprintDrill() {
 
           {/* Topic toggles */}
           <div style={{ marginBottom: '2rem' }}>
-            <label style={{ display: 'block', fontWeight: 600, fontSize: '0.95rem', marginBottom: '0.5rem', color: 'var(--ink)' }}>
+            <p id="sprint-topics-heading" style={{ display: 'block', fontWeight: 600, fontSize: '0.95rem', margin: '0 0 0.5rem', color: 'var(--ink)' }}>
               {pick('Select Topics (MoEYS Grade 12 High-Yield)', 'ជ្រើសរើសប្រធានបទ (កម្មវិធីថ្នាក់ទី១២)')}
-            </label>
-            <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem' }}>
+            </p>
+            <div role="group" aria-labelledby="sprint-topics-heading" style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem' }}>
               {BACII_SPRINT_TOPICS.map((topic) => {
                 const isSelected = selectedTopics.has(topic.id)
                 return (
                   <button
                     key={topic.id}
                     type="button"
+                    aria-pressed={isSelected}
                     onClick={() => toggleTopic(topic.id)}
                     style={{
                       minHeight: '44px',

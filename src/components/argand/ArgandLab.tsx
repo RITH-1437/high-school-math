@@ -329,18 +329,18 @@ export function ArgandLab() {
               <MathBlock tex={`\\arg(z_1 z_2) = \\arg(z_1) + \\arg(z_2) = ${fmtDeg(theta)}^\\circ + ${fmtDeg(theta2)}^\\circ = ${fmtDeg(thetaProduct)}^\\circ`} />
               {/* z₂ sliders */}
               <div className="argand-lab__slider-row" style={{ marginTop: '0.5rem' }}>
-                <label className="argand-lab__slider-label">
+                <label htmlFor="argand-a2" className="argand-lab__slider-label">
                   z₂: {pick('Real a₂', 'ពិត a₂')} = {fmt(a2, 2)}
                 </label>
-                <input type="range" min={-5} max={5} step={0.1} value={a2}
+                <input id="argand-a2" type="range" min={-5} max={5} step={0.1} value={a2}
                   onChange={(e) => setA2(Number(e.target.value))}
                   className="argand-lab__range" />
               </div>
               <div className="argand-lab__slider-row">
-                <label className="argand-lab__slider-label">
+                <label htmlFor="argand-b2" className="argand-lab__slider-label">
                   z₂: {pick('Imag b₂', 'ស្រមើ b₂')} = {fmt(b2, 2)}
                 </label>
-                <input type="range" min={-5} max={5} step={0.1} value={b2}
+                <input id="argand-b2" type="range" min={-5} max={5} step={0.1} value={b2}
                   onChange={(e) => setB2(Number(e.target.value))}
                   className="argand-lab__range" />
               </div>
@@ -350,18 +350,18 @@ export function ArgandLab() {
           {/* Sliders for z₁ */}
           <div className="argand-lab__sliders">
             <div className="argand-lab__slider-row">
-              <label className="argand-lab__slider-label">
+              <label htmlFor="argand-a1" className="argand-lab__slider-label">
                 {showProduct ? `z₁: ${pick('Real part a', 'ផ្នែកពិត a')}` : pick('Real part a', 'ផ្នែកពិត a')} = {fmt(a, 2)}
               </label>
-              <input type="range" min={-5} max={5} step={0.1} value={a}
+              <input id="argand-a1" type="range" min={-5} max={5} step={0.1} value={a}
                 onChange={(e) => setA(Number(e.target.value))}
                 className="argand-lab__range" />
             </div>
             <div className="argand-lab__slider-row">
-              <label className="argand-lab__slider-label">
+              <label htmlFor="argand-b1" className="argand-lab__slider-label">
                 {showProduct ? `z₁: ${pick('Imaginary part b', 'ផ្នែកស្រមើ b')}` : pick('Imaginary part b', 'ផ្នែកស្រមើ b')} = {fmt(b, 2)}
               </label>
-              <input type="range" min={-5} max={5} step={0.1} value={b}
+              <input id="argand-b1" type="range" min={-5} max={5} step={0.1} value={b}
                 onChange={(e) => setB(Number(e.target.value))}
                 className="argand-lab__range" />
             </div>

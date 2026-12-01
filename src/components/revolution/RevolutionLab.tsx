@@ -445,10 +445,11 @@ export function RevolutionLab() {
           {/* Sliders */}
           <div className="rev-lab__section">
             <div className="rev-lab__slider-row">
-              <label className="rev-lab__label">
+              <label htmlFor="rev-limit-a" className="rev-lab__label">
                 {pick('Lower limit a', 'ដែនកំណត់ទាប a')} = {fmt(aVal, 2)}
               </label>
               <input
+                id="rev-limit-a"
                 type="range" min={0} max={1.5} step={0.05} value={aVal}
                 className="rev-lab__range"
                 onChange={(e) => {
@@ -459,10 +460,11 @@ export function RevolutionLab() {
               />
             </div>
             <div className="rev-lab__slider-row">
-              <label className="rev-lab__label">
+              <label htmlFor="rev-limit-b" className="rev-lab__label">
                 {pick('Upper limit b', 'ដែនកំណត់លើ b')} = {fmt(bVal, 2)}
               </label>
               <input
+                id="rev-limit-b"
                 type="range" min={0.5} max={3} step={0.05} value={bVal}
                 className="rev-lab__range"
                 onChange={(e) => {

@@ -159,10 +159,10 @@ function ParabolaLab({ isKm }: { isKm: boolean }) {
         </div>
 
         <div className="conic-lab__slider-row">
-          <label className="conic-lab__label">
+          <label htmlFor="conic-parabola-p" className="conic-lab__label">
             {isKm ? 'ប៉ារ៉ាម៉ែត្រ p' : 'Focal parameter p'} = {fmt(p)}
           </label>
-          <input type="range" min={0.3} max={2.5} step={0.05} value={p}
+          <input id="conic-parabola-p" type="range" min={0.3} max={2.5} step={0.05} value={p}
             onChange={(e) => setP(Number(e.target.value))} className="conic-lab__range" />
         </div>
 
@@ -259,17 +259,17 @@ function EllipseLab({ isKm }: { isKm: boolean }) {
         </div>
 
         <div className="conic-lab__slider-row">
-          <label className="conic-lab__label">
+          <label htmlFor="conic-ellipse-a" className="conic-lab__label">
             {isKm ? 'អ័ក្សវែង a' : 'Semi-major a'} = {fmt(a)}
           </label>
-          <input type="range" min={1} max={4} step={0.1} value={a}
+          <input id="conic-ellipse-a" type="range" min={1} max={4} step={0.1} value={a}
             onChange={(e) => setA(Number(e.target.value))} className="conic-lab__range" />
         </div>
         <div className="conic-lab__slider-row">
-          <label className="conic-lab__label">
+          <label htmlFor="conic-ellipse-e" className="conic-lab__label">
             {isKm ? 'អិចសង់ទ្រិស៊ីតេ e' : 'Eccentricity e'} = {fmt(ecc)}
           </label>
-          <input type="range" min={0} max={0.95} step={0.01} value={ecc}
+          <input id="conic-ellipse-e" type="range" min={0} max={0.95} step={0.01} value={ecc}
             onChange={(e) => setEcc(Number(e.target.value))} className="conic-lab__range" />
         </div>
 
@@ -385,17 +385,17 @@ function HyperbolaLab({ isKm }: { isKm: boolean }) {
         </div>
 
         <div className="conic-lab__slider-row">
-          <label className="conic-lab__label">
+          <label htmlFor="conic-hyperbola-a" className="conic-lab__label">
             {isKm ? 'អ័ក្សទទឹង a' : 'Transverse a'} = {fmt(a)}
           </label>
-          <input type="range" min={0.5} max={3} step={0.1} value={a}
+          <input id="conic-hyperbola-a" type="range" min={0.5} max={3} step={0.1} value={a}
             onChange={(e) => setA(Number(e.target.value))} className="conic-lab__range" />
         </div>
         <div className="conic-lab__slider-row">
-          <label className="conic-lab__label">
+          <label htmlFor="conic-hyperbola-b" className="conic-lab__label">
             {isKm ? 'អ័ក្សប្ដូរ b' : 'Conjugate b'} = {fmt(b)}
           </label>
-          <input type="range" min={0.5} max={3} step={0.1} value={b}
+          <input id="conic-hyperbola-b" type="range" min={0.5} max={3} step={0.1} value={b}
             onChange={(e) => setB(Number(e.target.value))} className="conic-lab__range" />
         </div>
 
